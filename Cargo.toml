@@ -4,7 +4,7 @@ members = [ "libblackbody",]
 [package]
 name = "blackbody"
 description = "Blackbody is an image viewer for thermograms."
-version = "2.2.0"
+version = "2.3.0"
 license = "EUPL-1.2"
 authors = [ "Arthur Nieuwland <anieuwland@nimmerfort.eu>",]
 edition = "2024"
@@ -17,7 +17,8 @@ path = "src/main.rs"
 [dependencies]
 clap = { version = "4.6", features = ["derive"] }
 imgref = "1"
-libblackbody = { path = "libblackbody", version = "0.7.0" }
+# ilibblackbody = { path = "libblackbody", version = "0.7.0" }
+libblackbody = { version = "0.7.1" }
 log = "0.4"
 rgb = "0.8"
 uom = "0.38"

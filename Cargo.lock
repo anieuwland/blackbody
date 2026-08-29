@@ -143,7 +143,7 @@ checksum = "b4388bee8683e3d04af747c73422af53102d2bd24d9eadb6cbc100baef4b43f8"
 
 [[package]]
 name = "blackbody"
-version = "2.2.0"
+version = "2.3.0"
 dependencies = [
  "cairo-rs",
  "clap",
@@ -550,6 +550,8 @@ dependencies = [
 [[package]]
 name = "flyr"
 version = "0.8.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "4b8b63e911c4ce8261a14ca20145e0e89e578ea94794963a51a3890d1e28863c"
 dependencies = [
  "binrw",
  "image",
@@ -1126,7 +1128,7 @@ dependencies = [
 
 [[package]]
 name = "libblackbody"
-version = "0.7.0"
+version = "0.7.1"
 dependencies = [
  "binrw",
  "enum_dispatch",
@@ -1664,6 +1666,8 @@ dependencies = [
 [[package]]
 name = "serendip"
 version = "0.4.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "207c12f210c2788e6ab2fc2ea15ea0eb490cab7ec2840d3345e4a6ef9b7dee89"
 dependencies = [
  "env_logger",
  "imgref",

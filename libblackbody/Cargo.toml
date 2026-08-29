@@ -1,7 +1,7 @@
 [package]
 name = "libblackbody"
 description = "Decode and encode thermograms regardless of format - FLIR, Fluke, IRG, HTI, TIFF, PNG - providing a standard interface for all."
-version = "0.7.0"
+version = "0.7.1"
 license = "EUPL-1.2"
 authors = [ "Arthur Nieuwland <anieuwland@nimmerfort.eu>",]
 edition = "2024"
@@ -11,15 +11,14 @@ exclude = ["thermograms/"]
 [dependencies]
 binrw = "0.15"
 enum_dispatch = "0.3"
-flyr = { path = "../../flyr-rs", version = "0.8.1" }
-# flyr = "0.8"
+# flyr = { path = "../../flyr-rs", version = "0.8.1" }
+flyr = "0.8.1"
 imgref = "1"
 log = "0.4"
 ndarray = { version = "0.17", optional = true }
 rgb = "0.8"
-# libblackbody — revert to the registry dependency before publishing
-serendip = { path = "../../serendip", version = "0.4.0" }
-# serendip = "0.4"
+# serendip = { path = "../../serendip", version = "0.4.0" }
+serendip = "0.4"
 tiff = "0.11"
 uom = "0.38"
 
