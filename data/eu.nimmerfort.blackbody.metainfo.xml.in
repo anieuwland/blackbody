@@ -31,8 +31,8 @@
   </recommends>
 
   <description>
-    <p>Blackbody is a viewer for FLIR and Fluke thermograms and other thermal images. Explore temperatures under the cursor, render to different palettes and ranges, overlay the visible-light photo, and inspect embedded measurements and camera metadata.</p>
-    <p>Blackbody reads thermograms from many FLIR cameras, including the visible-light photo, and also opens Fluke thermograms from cameras such as the Ti400, Ti401p, TiS75+, and Ti25. Plain thermal data can be imported and exported as single-band TIFFs or 16-bit PNGs.</p>
+    <p>Blackbody is a viewer for FLIR, Fluke, HTI, and IRG thermograms and other thermal images. Explore temperatures under the cursor, render to different palettes and ranges, overlay the visible-light photo, and inspect embedded measurements and camera metadata.</p>
+    <p>Blackbody reads thermograms from many FLIR cameras, including the visible-light photo, and also opens Fluke thermograms from cameras such as the Ti400, Ti401p, TiS75+, and Ti25, HTI / ToolTop thermograms, and IRG thermograms such as the Topdon TC004. Plain thermal data can be imported and exported as single-band TIFFs or 16-bit PNGs.</p>
     <p>Features:</p>
     <ul>
       <li>Inspect the temperature under the cursor, in celsius, fahrenheit, or kelvin</li>
@@ -48,6 +48,20 @@
   </description>
 
   <releases>
+    <release version="2.3.0" date="2026-08-29" urgency="low" type="stable">
+      <description>
+        <p>This release adds support for more thermogram formats and brings Picture-in-Picture to Fluke cameras:</p>
+        <ul>
+          <li>Thermograms from DJI drones with a FLIR Tau camera (Zenmuse XT, XTR, and some XT2 files) now open; they used to fail to load</li>
+          <li>HTI / ToolTop files now open, including their metadata and the camera's three built-in spot measurements</li>
+          <li>IRG thermograms (e.g. Topdon TC004) now open, including the visible-light photo</li>
+          <li>Picture-in-Picture (Overlay) now works for Fluke thermograms (Ti400, Ti401p, TiS75+)</li>
+          <li>Fixed some FLIR visible-light photos (e.g. E40) decoding with a green-magenta color cast</li>
+          <li>Fixed a bug that could drop some embedded measurements</li>
+        </ul>
+      </description>
+    </release>
+
     <release version="2.2.0" date="2026-08-13" urgency="low" type="stable">
       <description>
         <p>Blackbody now opens Fluke thermograms! This release adds support for is2 files, both older binary and newer zip-style, from cameras such as the Ti400, Ti401p, TiS75+, and Ti25 — including the visible-light photo, embedded measurements, capture parameters, and the camera's palette. Other improvements:</p>

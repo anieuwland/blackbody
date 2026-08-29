@@ -1,8 +1,8 @@
 # Blackbody
 
-Blackbody is a viewer for FLIR and Fluke thermograms and other thermal images, for Linux and Windows. Explore temperatures under the cursor, render to different palettes and ranges, overlay the visible-light photo, and inspect embedded measurements and camera metadata.
+Blackbody is a viewer for FLIR, Fluke, HTI, and IRG thermograms and other thermal images, for Linux and Windows. Explore temperatures under the cursor, render to different palettes and ranges, overlay the visible-light photo, and inspect embedded measurements and camera metadata.
 
-Blackbody reads thermograms from many FLIR cameras, including the visible-light photo, and also opens Fluke thermograms from cameras such as the Ti400, Ti401p, TiS75+, and Ti25. Plain thermal data can be imported and exported as single-band TIFFs or 16-bit PNGs.
+Blackbody reads thermograms from many FLIR cameras, including the visible-light photo, and also opens Fluke thermograms from cameras such as the Ti400, Ti401p, TiS75+, and Ti25, HTI / ToolTop thermograms, and IRG thermograms such as the Topdon TC004. Plain thermal data can be imported and exported as single-band TIFFs or 16-bit PNGs.
 
 ![Screenshot of the application](https://bitbucket.org/nimmerwoner/blackbody/downloads/blackbody2-01.png)
 

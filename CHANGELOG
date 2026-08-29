@@ -1,11 +1,18 @@
 CHANGELOG
 ---------
 
-# Unreleased
+# 2.3.0 (2026-08-29)
 * Thermograms from DJI drones with a FLIR Tau camera (Zenmuse XT, XTR, and
   some XT2 files) now open; they used to fail to load
-* HTI / ToolTop files now open, although measurements and metadata don't load
-  yet
+* HTI / ToolTop files now open, including their metadata and the camera's
+  three built-in spot measurements
+* IRG thermograms (e.g. Topdon TC004) now open, including the visible-light
+  photo
+* Picture-in-Picture (Overlay) now works for Fluke thermograms (Ti400,
+  Ti401p, TiS75+)
+* Fixed some FLIR visible-light photos (e.g. E40) decoding with a
+  green-magenta color cast
+* Fixed a bug that could drop some embedded measurements
 
 # 2.2.0 (2026-08-13)
 * Fluke thermogram support: opens is2 files, both older binary and newer
