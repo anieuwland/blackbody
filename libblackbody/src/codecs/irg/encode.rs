@@ -1,4 +1,4 @@
-use image::{ExtendedColorType, ImageError, codecs::jpeg::JpegEncoder};
+use image::{ExtendedColorType, codecs::jpeg::JpegEncoder};
 use imgref::ImgVec;
 use rgb::RGB8;
 use uom::si::f32::ThermodynamicTemperature;
