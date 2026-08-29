@@ -9,6 +9,16 @@ a thermogram inspector.
 allow decoding FLIR and Fluke files, respectively. TIFF and PNG files are
 decoded by the [`image`](https://crates.io/crates/image) project.
 
+## Supported file formats
+
+| File format    | Temps | Visible | Measurements | Metadata | PiP / MSX  | Write |
+|----------------|------:|--------:|-------------:|---------:|-----------:|------:|
+| FLIR JPEG, FFF |   ✅  |     ✅  |          ✅  |      ✅  |        ✅  |       |
+| Fluke is2      |   ✅  |     ✅  |          ✅  |      ✅  |        ✅  |       |
+| HTI / ToolTop  |   ✅  |     ✅  |          ✅  |      ✅  |            |    ✅ |
+| Infiray IRG    |   ✅  |     ✅  |              |      ✅  |            |    ✅ |
+| PNG, TIFF      |   ✅  |         |              |          |            |    ✅ |
+
 ## Installation
 This library is available on [crates.io](https://crates.io/crates/libblackbody).
 Install by adding it to your Cargo.toml.

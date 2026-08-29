@@ -1,4 +1,4 @@
-# Unreleased
+# 0.7.0 (2026-08-13)
 
 * Decode from memory with `Thermogram::from_bytes`; every format struct also
   gained a `from_bytes` constructor and a `matches_magic` check.
